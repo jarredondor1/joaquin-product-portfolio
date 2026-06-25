@@ -4,7 +4,7 @@ Bilingual personal portfolio for Product Owner, Technical Product Manager, and B
 
 ## Positioning
 
-I turn digital friction into product clarity.
+Connecting teams around clearer product decisions.
 
 This portfolio communicates experience across:
 
@@ -12,7 +12,7 @@ This portfolio communicates experience across:
 - Product discovery
 - Customer journey mapping
 - User stories and acceptance criteria
-- QA strategy and validation
+- Software testing and quality validation
 - Digital experience and B2B adoption
 - Data-driven product decisions
 - Prototyping, validation, and continuous learning
@@ -22,10 +22,10 @@ This portfolio communicates experience across:
 
 This portfolio is designed as a living product artifact, not just a resume. It explains:
 
-- What I do in plain language
-- How I approach product work
+- What product collaboration looks like in plain language
+- How product work can move from ambiguity to shared decisions
 - What evidence supports my experience
-- How I use cases and artifacts to make my thinking visible
+- How cases and artifacts make the product process visible
 - How my diverse background became a product lens
 
 ## Files
