@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BA Operating Model | Joaquin Arredondo</title>
+    <meta
+      name="description"
+      content="Caso de producto anonimizado: modelo operativo BA para convertir solicitudes ambiguas en problemas entendidos, requerimientos claros, historias trazables y aprendizaje post-entrega."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Joaquin Arredondo</a>
+      <nav aria-label="Navegacion del caso">
+        <a href="index.html#evidence">Evidencia</a>
+        <a href="index.html#lab">Laboratorio</a>
+        <a href="index.html#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="case-hero" aria-labelledby="case-title">
+        <div>
+          <p class="eyebrow">Operating model publicado</p>
+          <h1 id="case-title">BA Operating Model: de redactar historias a crear claridad de producto.</h1>
+          <p class="hero-text">
+            Caso anonimizado de un flujo de trabajo diseñado para que Business Analysis dejara de ser
+            un rol reactivo y se convirtiera en una práctica de discovery, alineación, documentación,
+            trazabilidad y aprendizaje continuo.
+          </p>
+          <div class="artifact-meta" aria-label="Resumen del artefacto">
+            <span>Rol: Business Analyst</span>
+            <span>Estado: Flujo definido y documentado</span>
+            <span>Material: Confluence, Jira y flujo BA anonimizado</span>
+          </div>
+        </div>
+        <aside class="case-summary">
+          <h2>La tensión</h2>
+          <p>
+            Cuando una historia de usuario nace sin entender el problema, el equipo entrega algo,
+            pero no necesariamente entrega valor.
+          </p>
+        </aside>
+      </section>
+
+      <section class="section artifact-section" aria-labelledby="problem-title">
+        <div class="artifact-grid">
+          <article>
+            <p class="eyebrow">Problema observado</p>
+            <h2 id="problem-title">El BA estaba siendo usado como transcriptor.</h2>
+            <p>
+              El flujo anterior recibía información parcial desde áreas técnicas o de negocio y la
+              convertía demasiado rápido en historias. El resultado era una cadena débil: poca
+              claridad del objetivo, criterios ambiguos, desarrollo con preguntas tardías y entregas
+              que podían no resolver la necesidad original.
+            </p>
+          </article>
+          <article>
+            <p class="eyebrow">Hipótesis de proceso</p>
+            <h2>Si primero entendemos el problema, la historia nace con mejor contexto.</h2>
+            <p>
+              El modelo propone involucrar antes a negocio, Product Owner, BA, arquitectura, QA,
+              líderes técnicos y desarrollo para analizar necesidad, restricciones, riesgos y
+              alternativas antes de convertir la solución en HU.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section visual-artifact" aria-labelledby="flow-title">
+        <div class="section-heading">
+          <p class="eyebrow">Flujo de levantamiento</p>
+          <h2 id="flow-title">El punto de control no es escribir la historia; es validar entendimiento.</h2>
+        </div>
+        <div class="ba-flow" aria-label="Flujo anonimizado de levantamiento de historia de usuario">
+          <div class="flow-step">Deteccion de la necesidad<br /><span>Negocio + PO + BA</span></div>
+          <div class="flow-step">Empatizar con la necesidad</div>
+          <div class="flow-step">Definicion y analisis</div>
+          <div class="flow-step">Validacion tecnica preliminar<br /><span>BA + LT + Dev + QA + Arquitectura</span></div>
+          <div class="flow-step">Ideacion de posibles soluciones<br /><span>Impact mapping / story mapping</span></div>
+          <div class="flow-decision">¿Cumple con lo esperado?</div>
+          <div class="flow-step">Sesion de refinamiento<br /><span>PO + BA + equipo tecnico + negocio</span></div>
+          <div class="flow-step success">Historia de usuario final</div>
+          <div class="flow-step">Desarrollo de la historia</div>
+          <div class="flow-step learning">Retroalimentacion post-entrega<br /><span>Validar solucion y documentar aprendizaje</span></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="method-title">
+        <div class="section-heading">
+          <p class="eyebrow">Metodo de trabajo</p>
+          <h2 id="method-title">La metodologia aterriza discovery en preguntas simples.</h2>
+        </div>
+        <div class="question-grid">
+          <article><span>Who</span><p>¿A quién afecta el problema?</p></article>
+          <article><span>What</span><p>¿Qué ocurre exactamente?</p></article>
+          <article><span>When</span><p>¿Cuándo sucede y con qué frecuencia?</p></article>
+          <article><span>Where</span><p>¿En qué parte del sistema o proceso ocurre?</p></article>
+          <article><span>Why</span><p>¿Por qué es importante resolverlo ahora?</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="artifacts-title">
+        <div class="section-heading">
+          <p class="eyebrow">Artefactos del sistema</p>
+          <h2 id="artifacts-title">El modelo separa analisis, requerimiento y seguimiento.</h2>
+        </div>
+        <div class="mechanics-grid">
+          <article>
+            <span>01</span>
+            <h3>Analisis central en Confluence</h3>
+            <p>Descripcion del problema, pain points, evidencias, enlaces y requerimientos no funcionales.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Requerimientos especificos</h3>
+            <p>Detalle funcional por necesidad para evitar que una epica mezcle decisiones distintas.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Historias de usuario en Jira</h3>
+            <p>HU derivadas del analisis, con criterios iniciales y contexto trazable.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Validacion QA y tecnica</h3>
+            <p>Revisión temprana de criterios, impacto tecnico, arquitectura, deuda y riesgos.</p>
+          </article>
+          <article>
+            <span>05</span>
+            <h3>Trazabilidad problema-solucion</h3>
+            <p>Conectar necesidad, epica, historias, decisiones y entregables para reducir ambigüedad.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <h3>Aprendizaje post-entrega</h3>
+            <p>Validar si la HU resolvió el problema y documentar mejoras para el siguiente ciclo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section artifact-section" aria-labelledby="example-title">
+        <div class="artifact-grid three">
+          <article>
+            <p class="eyebrow">Ejemplo aplicado</p>
+            <h2 id="example-title">Customer journey como insumo de decision.</h2>
+            <p>
+              Un análisis de journey permitió mapear awareness, consideración, decisión, servicio y
+              loyalty, identificando fricciones en búsqueda, carrito, checkout, tracking y retención.
+            </p>
+          </article>
+          <article>
+            <p class="eyebrow">De insight a backlog</p>
+            <h2>Las oportunidades se convirtieron en opciones accionables.</h2>
+            <p>
+              El análisis produjo recomendaciones como tracking de funnel, visualización de logs para
+              negocio, heatmaps, NPS, validación de nuevas funcionalidades y criterios UX.
+            </p>
+          </article>
+          <article>
+            <p class="eyebrow">Valor del modelo</p>
+            <h2>La documentacion deja de ser archivo y se vuelve memoria de producto.</h2>
+            <p>
+              Cada decisión tiene contexto: qué problema se vio, qué evidencia lo respalda, qué se
+              propuso, qué equipo debe validar y qué aprendizaje queda para el siguiente ciclo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="impact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Impacto esperado</p>
+          <h2 id="impact-title">Un buen proceso BA reduce ruido antes de que llegue al sprint.</h2>
+        </div>
+        <ol class="validation-list">
+          <li>
+            <strong>Menos ambigüedad:</strong>
+            las historias nacen con problema, contexto, alcance y criterios más claros.
+          </li>
+          <li>
+            <strong>Mejor colaboracion:</strong>
+            negocio, producto, QA y tecnología participan antes de comprometer la solución.
+          </li>
+          <li>
+            <strong>Priorizacion con evidencia:</strong>
+            los pain points y datos del journey alimentan backlog y roadmap.
+          </li>
+          <li>
+            <strong>Menos retrabajo:</strong>
+            las dudas se identifican en discovery/refinamiento, no tarde en desarrollo o post-entrega.
+          </li>
+        </ol>
+      </section>
+
+      <section class="section case-closing" aria-labelledby="closing-title">
+        <p class="eyebrow">Aprendizaje</p>
+        <h2 id="closing-title">El BA puede ser el sistema nervioso entre problema, evidencia y entrega.</h2>
+        <p>
+          Este caso muestra una parte central de mi forma de trabajar: no asumir que una solicitud ya
+          es un requerimiento. Primero hay que entender la necesidad, contrastarla con evidencia,
+          involucrar a las personas correctas y convertirla en una historia que el equipo pueda
+          construir con sentido.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="index.html#lab">Volver al portafolio</a>
+          <a class="button secondary" href="mailto:fs.joaquin.arredondo@gmail.com">Conversemos</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
