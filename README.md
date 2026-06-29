@@ -1,32 +1,32 @@
-# Joaquin Arredondo - Product Portfolio
+# Joaquin Arredondo - Digital Portfolio
 
 Bilingual personal portfolio for Product Owner, Technical Product Manager, and Business Analyst roles.
 
 ## Positioning
 
-Connecting teams around clearer product decisions.
+Connecting teams around clearer digital decisions.
 
 This portfolio communicates experience across:
 
 - E-commerce business analysis
-- Product discovery
+- Discovery
 - Customer journey mapping
 - User stories and acceptance criteria
 - Software testing and quality validation
 - Digital experience and B2B adoption
-- Data-driven product decisions
+- Data-driven decisions
 - Prototyping, validation, and continuous learning
 - Technology education and emerging technology exploration
 
-## Product Philosophy
+## Working Philosophy
 
-This portfolio is designed as a living product artifact, not just a resume. It explains:
+This portfolio is designed as a living artifact, not just a resume. It explains:
 
-- What product collaboration looks like in plain language
-- How product work can move from ambiguity to shared decisions
+- What collaboration looks like in plain language
+- How ambiguous work can move toward shared decisions
 - What evidence supports my experience
-- How cases and artifacts make the product process visible
-- How my diverse background became a product lens
+- How cases and artifacts make the process visible
+- How my diverse background became a decision-making lens
 
 ## Files
 
@@ -36,7 +36,7 @@ This portfolio is designed as a living product artifact, not just a resume. It e
 - `ecommerce-journey-map.html` - public case for journey analysis
 - `loyalty-concept.html` - public case for an AI-prototyped loyalty concept
 - `ba-operating-model.html` - public case for the BA operating model and requirements flow
-- `ai-product-assistant.html` - lightweight AI product assistant concept
+- `ai-product-assistant.html` - lightweight AI assistant concept
 - `assets/` - CV files and supporting static assets
 
 ## Deployment

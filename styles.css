@@ -53,7 +53,19 @@ a {
   padding: 16px max(24px, calc((100vw - var(--max)) / 2));
   background: rgba(255, 255, 255, 0.9);
   border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(10px);
+  transition:
+    padding 180ms ease,
+    background-color 180ms ease,
+    backdrop-filter 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.site-header.scrolled {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 28px rgba(23, 32, 51, 0.07);
 }
 
 .brand {
@@ -165,6 +177,11 @@ h1 {
   margin: 0;
   font-size: clamp(42px, 6.4vw, 74px);
   line-height: 0.98;
+}
+
+.headline-word {
+  display: inline-block;
+  will-change: transform, opacity;
 }
 
 .hero h1,
@@ -417,6 +434,7 @@ h3 {
 }
 
 .po-flow {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(6, minmax(150px, 1fr));
   gap: 0;
@@ -428,11 +446,28 @@ h3 {
     #172033;
 }
 
+.process-line-svg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.process-line-path {
+  stroke: rgba(154, 215, 189, 0.6);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .po-flow article {
   position: relative;
+  z-index: 1;
   min-height: 280px;
   padding: 24px;
   border-right: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(23, 32, 51, 0.74);
+  transform-style: preserve-3d;
 }
 
 .po-flow article:last-child {
@@ -590,6 +625,8 @@ h3 {
   min-height: 340px;
   position: relative;
   overflow: hidden;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
 }
 
 .case-card::before {
@@ -1355,5 +1392,20 @@ h3 {
 
   .flow-step::after {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .site-header {
+    transition: none;
+  }
+
+  .headline-word,
+  .case-card {
+    will-change: auto;
   }
 }
